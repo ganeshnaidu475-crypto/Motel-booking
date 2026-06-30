@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="dl_definition">
+    <dl_definition action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <matcher_table>x_1654466_motel_0_motel_booking_lookup</matcher_table>
+        <name>Motel booking lookup def</name>
+        <run_on_form_change>true</run_on_form_change>
+        <run_on_insert>true</run_on_insert>
+        <run_on_update>false</run_on_update>
+        <source_table>x_1654466_motel_0_motel_booking</source_table>
+        <sys_class_name>dl_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-01 06:39:28</sys_created_on>
+        <sys_id>f129382483008310e8a0fbb6feaad331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Motel booking lookup def</sys_name>
+        <sys_package display_value="Motel booking" source="x_1654466_motel_0">8bfff4dc83000310e8a0fbb6feaad3c1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Motel booking">8bfff4dc83000310e8a0fbb6feaad3c1</sys_scope>
+        <sys_update_name>dl_definition_f129382483008310e8a0fbb6feaad331</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-01 06:39:28</sys_updated_on>
+    </dl_definition>
+</record_update>

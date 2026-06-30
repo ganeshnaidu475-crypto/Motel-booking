@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="a130411083400310e8a0fbb6feaad354" label="Motel booking" max_length="40" name="x_1654466_motel_0_motel_booking" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Check in" max_length="40" name="check_in" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Gender" max_length="40" name="gender" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Female" sequence="1" value="Female"/>
+                <element inactive_on_update="false" label="Male" sequence="0" value="Male"/>
+                <element inactive_on_update="false" label="Other" sequence="2" value="Other"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Hotel type" max_length="40" name="hotel_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="3 star" sequence="1" value="3 star"/>
+                <element inactive_on_update="false" label="7 star" sequence="4" value="7 star"/>
+                <element inactive_on_update="false" label="5 star" sequence="3" value="5 star"/>
+                <element inactive_on_update="false" label="4 star" sequence="2" value="4 star"/>
+                <element inactive_on_update="false" label="2 star" sequence="0" value="2 star"/>
+            </choice>
+        </element>
+        <element label="Mobile number" max_length="40" name="mobile_number" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Work notes" max_length="40" name="work_notes" type="journal_input"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" label="Manager" max_length="1024" name="manager" reference="sys_user" type="glide_list"/>
+        <element attributes="encode_utf8=false" dependent="assignment_group" dependent_on_field="assignment_group" label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference" use_dependent_field="true"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Booking reason" max_length="40" name="booking_reason" type="string">
+            <choice/>
+        </element>
+        <element attributes="encode_utf8=false" label="Assignment group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Room type" max_length="40" name="room_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Single room" sequence="3" value="Single room"/>
+                <element inactive_on_update="false" label="Double bed" sequence="2" value="Double bed"/>
+                <element inactive_on_update="false" label="Deluxe" sequence="1" value="Deluxe"/>
+                <element inactive_on_update="false" label="Suite room" sequence="0" value="Suite room"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Check out" max_length="40" name="check_out" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Additional comments (Customer visible)" max_length="40" name="additional_comments_customer_visible" type="journal_input"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" label="Watchlist" max_length="1024" name="watchlist" reference="sys_user" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" label="Comments" max_length="100" name="comments" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="New" label="Booking status" max_length="40" name="booking_status" type="string">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="Already booked" sequence="0" value="Already booked"/>
+                <element inactive_on_update="false" label="New" sequence="5" value="New"/>
+                <element inactive_on_update="false" label="Booking closed" sequence="2" value="Booking closed"/>
+                <element inactive_on_update="false" label="Booking cancelled" sequence="1" value="Booking cancelled"/>
+                <element inactive_on_update="false" label="Already booking" sequence="0" value="Already booking"/>
+                <element inactive_on_update="false" label="Booking confirmed" sequence="3" value="Booking confirmed"/>
+                <element inactive_on_update="false" label="Booking pending" sequence="4" value="Booking pending"/>
+            </choice>
+        </element>
+        <element attributes="pdf_cell_type=image" label="Add image" max_length="40" name="add_image" type="user_image"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" dependent="booking_country" dependent_on_field="booking_country" label="Booking state" max_length="40" name="booking_state" type="string" use_dependent_field="true">
+            <choice>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Uttar Pradesh" sequence="80" value="Uttar Pradesh"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Andhra Pradesh" sequence="10" value="Andhra Pradesh"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Karnataka" sequence="30" value="Karnataka"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Delhi" sequence="70" value="Delhi"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Telangana" sequence="20" value="Telangana"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Tamil Nadu" sequence="40" value="Tamil Nadu"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Goa" sequence="60" value="Goa"/>
+                <element dependent_value="8938b7111b121100763d91eebc0713ec" inactive_on_update="false" label="Maharastra" sequence="50" value="Maharastra"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Booking Channel" max_length="40" name="booking_channel" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Email" sequence="1" value="Email"/>
+                <element inactive_on_update="false" label="Mobile" sequence="0" value="Mobile"/>
+                <element inactive_on_update="false" label="Walkin" sequence="5" value="Walkin"/>
+                <element inactive_on_update="false" label="Self service" sequence="4" value="Self service"/>
+                <element inactive_on_update="false" label="Customer care" sequence="2" value="Customer care"/>
+                <element inactive_on_update="false" label="Virtual agent" sequence="3" value="Virtual agent"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" choice_field="title" choice_table="sys_user" label="Employee designation" max_length="40" name="employee_designation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Chief Financial Officer" sequence="2" value="Chief Financial Officer"/>
+                <element inactive_on_update="false" label="Junior Developer" sequence="6" value="Junior Developer"/>
+                <element inactive_on_update="false" label="System Administrator" sequence="10" value="System Administrator"/>
+                <element inactive_on_update="false" label="Administrative Assistant" sequence="0" value="Administrative Assistant"/>
+                <element inactive_on_update="false" label="Vice President" sequence="11" value="Vice President"/>
+                <element inactive_on_update="false" label="Chief Technology Officer" sequence="3" value="Chief Technology Officer"/>
+                <element inactive_on_update="false" label="Sales Executive" sequence="7" value="Sales Executive"/>
+                <element inactive_on_update="false" label="Director" sequence="4" value="Director"/>
+                <element inactive_on_update="false" label="Senior Developer" sequence="8" value="Senior Developer"/>
+                <element inactive_on_update="false" label="Chief Executive Officer" sequence="1" value="Chief Executive Officer"/>
+                <element inactive_on_update="false" label="IT Technician" sequence="5" value="IT Technician"/>
+                <element inactive_on_update="false" label="Solution Consultant" sequence="9" value="Solution Consultant"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Employee department" max_length="32" name="employee_department" reference="cmn_department" type="reference"/>
+        <element attributes="encode_utf8=false" label="Booking for" max_length="32" name="booking_for" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:gs.getUserID();" dynamic_default_value="90d1921e5f510100a9ad2572f2b477fe" label="Caller" max_length="40" name="caller" reference="sys_user" type="reference" use_dynamic_default="true"/>
+        <element attributes="no_sort=true,slushbucket_ref_no_expand=true" label="Worknotes" max_length="1024" name="worknotes" reference="sys_user" type="glide_list"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" dependent="booking_state" dependent_on_field="booking_state" label="Booking city" max_length="40" name="booking_city" type="string" use_dependent_field="true">
+            <choice>
+                <element dependent_value="Telangana" inactive_on_update="false" label="Warangal" sequence="8" value="Warangal"/>
+                <element dependent_value="Telangana" inactive_on_update="false" label="Guntur" sequence="2" value="Guntur"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Anantapur" sequence="0" value="Anantapur"/>
+                <element dependent_value="Telangana" inactive_on_update="false" label="Hyderabad" sequence="7" value="Hyderabad"/>
+                <element dependent_value="Telangana" inactive_on_update="false" label="Medchal" sequence="10" value="Medchal"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Vizag" sequence="6" value="Vizag"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Amaravati" sequence="1" value="Amaravati"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Chittor" sequence="4" value="Chittor"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Nellore" sequence="5" value="Nellore"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Vijayawada" sequence="0" value="Vijayawada"/>
+                <element dependent_value="Telangana" inactive_on_update="false" label="Karimnagar" sequence="9" value="Karimnagar"/>
+                <element dependent_value="Andhra Pradesh" inactive_on_update="false" label="Ongole" sequence="3" value="Ongole"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Booking Country" max_length="32" name="booking_country" reference="core_country" type="reference"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <element attributes="omit_sys_original=true,serializer=com.glide.currency2.Currency2XMLSerializer" label="Hotel price" max_length="32" name="hotel_price" type="currency2"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="assignment_group"/>
+        </index>
+        <index name="index3">
+            <element name="booking_country"/>
+        </index>
+        <index name="index4">
+            <element name="booking_for"/>
+        </index>
+        <index name="index5">
+            <element name="employee_department"/>
+        </index>
+        <index name="index6">
+            <element name="hotel_price"/>
+        </index>
+    </element>
+</database>

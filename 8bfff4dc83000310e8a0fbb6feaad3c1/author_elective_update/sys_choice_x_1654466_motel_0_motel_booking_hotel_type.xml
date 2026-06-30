@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="hotel_type" table="x_1654466_motel_0_motel_booking" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>hotel_type</element>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:33:01</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>hotel_type</sys_name>
+            <sys_package display_value="Motel booking" source="x_1654466_motel_0">8bfff4dc83000310e8a0fbb6feaad3c1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Motel booking">8bfff4dc83000310e8a0fbb6feaad3c1</sys_scope>
+            <sys_update_name>sys_choice_x_1654466_motel_0_motel_booking_hotel_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:33:01</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>hotel_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>2 star</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:33:01</sys_updated_on>
+            <value>2 star</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>hotel_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>3 star</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:33:01</sys_updated_on>
+            <value>3 star</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>hotel_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>4 star</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:33:01</sys_updated_on>
+            <value>4 star</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>hotel_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>5 star</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:33:01</sys_updated_on>
+            <value>5 star</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>hotel_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>7 star</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:33:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:33:02</sys_updated_on>
+            <value>7 star</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

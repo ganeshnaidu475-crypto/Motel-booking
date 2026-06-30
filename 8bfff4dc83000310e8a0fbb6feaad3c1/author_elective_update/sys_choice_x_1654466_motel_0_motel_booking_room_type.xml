@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="room_type" table="x_1654466_motel_0_motel_booking" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>room_type</element>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:34:04</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>room_type</sys_name>
+            <sys_package display_value="Motel booking" source="x_1654466_motel_0">8bfff4dc83000310e8a0fbb6feaad3c1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Motel booking">8bfff4dc83000310e8a0fbb6feaad3c1</sys_scope>
+            <sys_update_name>sys_choice_x_1654466_motel_0_motel_booking_room_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:34:04</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>room_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Suite room</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:34:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:34:04</sys_updated_on>
+            <value>Suite room</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>room_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Deluxe</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:34:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:34:04</sys_updated_on>
+            <value>Deluxe</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>room_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Double bed</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:34:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:34:04</sys_updated_on>
+            <value>Double bed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>room_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Single room</label>
+            <language>en</language>
+            <name>x_1654466_motel_0_motel_booking</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-31 13:34:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-31 13:34:45</sys_updated_on>
+            <value>Single room</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
